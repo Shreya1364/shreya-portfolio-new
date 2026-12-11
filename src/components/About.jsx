@@ -13,7 +13,7 @@ function About() {
           <p className="text-lg leading-8 text-slate-300">
             I'm a Computer Science Engineering graduate who enjoys building applications that solve practical problems. My experience spans software development, mobile app development, databases, and AI-powered features.
           </p>
-          <p className="mt-5 leading-8 text-slate-400">
+          <p className="mt-5 leading-8 text-slate-300">
             I've worked with Flutter and Firebase, integrated APIs, explored OCR-based receipt reading, and built CareerPilot AI using Python, Streamlit, Gemini API, and retrieval-augmented generation (RAG) concepts. I like learning by building, testing, and improving real projects.
           </p>
           <div className="mt-7 flex flex-wrap gap-2">
@@ -27,7 +27,7 @@ function About() {
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 15 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="surface-card flex gap-4 p-6">
             <div className="icon-tile"><Code2 size={22} /></div>
-            <div><h3 className="font-semibold text-white">Development interests</h3><p className="mt-2 text-sm leading-6 text-slate-400">Software engineering, mobile apps, APIs, databases and full-stack fundamentals.</p></div>
+            <div><h3 className="font-semibold text-white">Development interests</h3><p className="mt-2 text-sm leading-6 text-slate-400">Software engineering, mobile apps, APIs, databases, AI Engineer and full-stack fundamentals.</p></div>
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 15 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="surface-card flex gap-4 p-6">
             <div className="icon-tile"><BrainCircuit size={22} /></div>

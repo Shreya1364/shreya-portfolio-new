@@ -26,7 +26,7 @@ function Hero() {
         >
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-violet-400/10 px-4 py-2 text-sm text-violet-200">
             <Sparkles size={16} />
-            Software Development · Generative AI
+            Software Development · AI Engineer
           </div>
 
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-slate-400">
@@ -34,7 +34,7 @@ function Hero() {
           </p>
 
           <h1 className="text-5xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Shreya <span className="gradient-text">Jadhav.</span>
+            Shreya <span className="gradient-text">Jadhav</span>
           </h1>
 
           <h2 className="mt-5 max-w-2xl text-2xl font-medium leading-relaxed text-slate-200 sm:text-3xl">
